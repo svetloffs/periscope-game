@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Перископ</string>
+    <string name="title_activity_main">Перископ</string>
+    <string name="package_name">ru.arcade.morskoyboy</string>
+    <string name="custom_url_scheme">ru.arcade.morskoyboy</string>
+</resources>
